@@ -1,0 +1,31 @@
+[project]
+name = "nb2kf-cpu-kale"
+version = "0.1.0"
+description = "Multi-agent system for converting Jupyter notebooks to Kubeflow Pipelines using Kale 2.0"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-openai>=0.2.0",
+    "kfp>=2.16.0",
+    "kfp-server-api>=2.16.0",
+    "nbformat>=5.10.4",
+    "typer>=0.12.0",
+    "pydantic>=2.0.0",
+    "kubernetes>=30.0.0",
+    "nbclient>=0.10.0",
+    "dill>=0.3.0",
+    "kubeflow-kale==2.0.0rc1",
+    "minio>=7.2.0",
+]
+
+[project.scripts]
+nb2kf-cpu-kale = "main:main"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+    "black>=24.0.0",
+    "ruff>=0.5.0",
+]
